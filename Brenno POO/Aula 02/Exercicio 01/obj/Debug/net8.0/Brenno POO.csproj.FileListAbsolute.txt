@@ -1,0 +1,14 @@
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\Brenno POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\Brenno POO.AssemblyInfoInputs.cache
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\Brenno POO.AssemblyInfo.cs
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\Brenno POO.csproj.CoreCompileInputs.cache
+C:\Users\alunolab\Desktop\Brenno POO\bin\Debug\net8.0\Brenno POO.exe
+C:\Users\alunolab\Desktop\Brenno POO\bin\Debug\net8.0\Brenno POO.deps.json
+C:\Users\alunolab\Desktop\Brenno POO\bin\Debug\net8.0\Brenno POO.runtimeconfig.json
+C:\Users\alunolab\Desktop\Brenno POO\bin\Debug\net8.0\Brenno POO.dll
+C:\Users\alunolab\Desktop\Brenno POO\bin\Debug\net8.0\Brenno POO.pdb
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\Brenno POO.dll
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\refint\Brenno POO.dll
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\Brenno POO.pdb
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\Brenno POO.genruntimeconfig.cache
+C:\Users\alunolab\Desktop\Brenno POO\obj\Debug\net8.0\ref\Brenno POO.dll
